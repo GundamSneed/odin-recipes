@@ -1,0 +1,65 @@
+/* Stylesheet for my recipe site */
+* {
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+
+body {
+
+background-color: rgb(18, 121, 121);
+
+}
+
+h1 {
+
+    color: black;
+    background-color: green;
+    padding: 20px;
+    text-align: center;
+    border: solid 3px;
+    border-color: maroon;
+
+}
+
+h2 {
+
+    color: maroon;
+    background-color: green;
+    padding: 16px;
+    border: solid 3px;
+    border-color: maroon;
+}
+
+ul, ol {
+
+    color: whitesmoke;
+    padding: 40px;
+    margin: 10px;
+    border: solid 3px;
+    border-color: maroon;
+
+}
+
+p {
+
+    color: whitesmoke;
+    padding: 20px;
+    margin: 10px;
+    border: solid 3px;
+    border-color: maroon;
+}
+
+img {
+
+    display: block;
+    margin: auto;
+
+}
+
+.home-button {
+
+    display: block;
+    text-align: center;
+
+}
